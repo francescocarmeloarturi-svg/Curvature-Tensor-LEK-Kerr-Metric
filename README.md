@@ -1,4 +1,4 @@
-## Lorentzian–quasi-Euclidean Kerr (LEK) metric <br> <br>
+## Lorentzian–quasi-Euclidean Kerr (LEK) metric
 
 This repository contains the Mathematica implementation used to compute
 the geometric and curvature quantities associated with the Lorentzian
